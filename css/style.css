@@ -225,3 +225,46 @@ body {
     object-fit: cover;
     display: block;
 }
+/* RESPONSIVIDADE PARA CELULARES */
+@media (max-width: 768px) {
+
+    .formulario {
+        width: 100%;
+        min-height: 100vh;
+        padding: 30px 20px;
+    }
+
+    .painel-ilustracao {
+        display: none;
+    }
+
+    .cabecalho h1 {
+        font-size: 22px;
+    }
+
+    .campo label {
+        font-size: 13px;
+    }
+
+    .campo input,
+    .campo select {
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .termos {
+        margin-top: 25px;
+    }
+
+    .termos label {
+        font-size: 13px;
+    }
+
+    .botoes {
+        flex-wrap: wrap;
+    }
+
+    .botoes button {
+        min-height: 42px;
+    }
+}
