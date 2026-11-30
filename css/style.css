@@ -108,3 +108,30 @@ body {
     outline: none;
     border-color: #2639a5;
 }
+
+/* TERMOS E CONDIÇÕES */
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 34px;
+}
+
+.termos input {
+    width: 15px;
+    height: 15px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.termos label {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #555555;
+}
+
+.termos a {
+    color: #ed3515;
+    text-decoration: none;
+}
