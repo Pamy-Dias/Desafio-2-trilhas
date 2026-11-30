@@ -34,14 +34,41 @@ body {
 
 .painel-ilustracao {
     width: 50%;
-    min-height: 100vh;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
     background-color: #2639a5;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 40px;
 }
 
+.ilustracao {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.ilustracao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.logotipos {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 230px;
+    z-index: 1;
+}
+
+.logotipos img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 /* CABEÇALHO DO FORMULÁRIO */
 
 .cabecalho h1 {
@@ -186,4 +213,15 @@ body {
 
 .botao-inscricao:hover {
     background-color: #cf2c11;
+}
+.ilustracao {
+    width: 100%;
+    height: 100%;
+}
+
+.ilustracao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
