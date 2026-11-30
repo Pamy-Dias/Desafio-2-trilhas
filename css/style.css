@@ -135,3 +135,51 @@ body {
     color: #ed3515;
     text-decoration: none;
 }
+
+/* ÁREA DOS BOTÕES */
+
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* ESTILO GERAL DOS BOTÕES */
+
+.botoes button {
+    height: 38px;
+    padding: 0 20px;
+
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+/* BOTÃO CANCELAR */
+
+.botao-cancelar {
+    background-color: #ffffff;
+    color: #ed3515;
+    border: 1px solid #ed3515;
+}
+
+/* BOTÃO FAZER INSCRIÇÃO */
+
+.botao-inscricao {
+    background-color: #ed3515;
+    color: #ffffff;
+    border: 1px solid #ed3515;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.botao-cancelar:hover {
+    background-color: #fff1ed;
+}
+
+.botao-inscricao:hover {
+    background-color: #cf2c11;
+}
