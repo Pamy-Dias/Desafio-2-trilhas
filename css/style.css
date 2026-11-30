@@ -1,0 +1,39 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORPO DA PÁGINA */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* ÁREA DO FORMULÁRIO */
+
+.formulario {
+    width: 50%;
+    background-color: #ffffff;
+    padding: 40px 54px;
+}
+
+/* PAINEL DA ILUSTRAÇÃO */
+
+.painel-ilustracao {
+    width: 50%;
+    min-height: 100vh;
+    background-color: #2639a5;
+}
