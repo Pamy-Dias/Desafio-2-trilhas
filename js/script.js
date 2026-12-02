@@ -148,3 +148,54 @@ form.addEventListener("reset", function () {
   definirErro(cpfInput, erroCpf, "");
   definirErro(nascimentoInput, erroNascimento, "");
 });
+
+
+function aplicarMascaraNascimento(event) {
+  let numeros = event.target.value.replace(/\D/g, "").slice(0, 8);
+
+  if (numeros.length > 4) {
+    numeros = `${numeros.slice(0, 2)}/${numeros.slice(2, 4)}/${numeros.slice(4)}`;
+  } else if (numeros.length > 2) {
+    numeros = `${numeros.slice(0, 2)}/${numeros.slice(2)}`;
+  }
+
+  event.target.value = numeros;
+}
+
+function aplicarMascaraCPF(event) {
+  let numeros = event.target.value.replace(/\D/g, "").slice(0, 11);
+
+  if (numeros.length > 9) {
+    numeros = `${numeros.slice(0, 3)}.${numeros.slice(3, 6)}.${numeros.slice(6, 9)}-${numeros.slice(9)}`;
+  } else if (numeros.length > 6) {
+    numeros = `${numeros.slice(0, 3)}.${numeros.slice(3, 6)}.${numeros.slice(6)}`;
+  } else if (numeros.length > 3) {
+    numeros = `${numeros.slice(0, 3)}.${numeros.slice(3)}`;
+  }
+
+  event.target.value = numeros;
+}
+
+
+function aplicarMascaraTelefone(event) {
+  let numeros = event.target.value.replace(/\D/g, "").slice(0, 11);
+
+  if (numeros.length > 6) {
+    
+    if (numeros.length > 10) {
+      numeros = `(${numeros.slice(0, 2)}) ${numeros.slice(2, 7)}-${numeros.slice(7)}`;
+    } else {
+      numeros = `(${numeros.slice(0, 2)}) ${numeros.slice(2, 6)}-${numeros.slice(6)}`;
+    }
+  } else if (numeros.length > 2) {
+    numeros = `(${numeros.slice(0, 2)}) ${numeros.slice(2)}`;
+  } else if (numeros.length > 0) {
+    numeros = `(${numeros}`;
+  }
+
+  event.target.value = numeros;
+}
+
+nascimentoInput.addEventListener("input", aplicarMascaraNascimento);
+cpfInput.addEventListener("input", aplicarMascaraCPF);
+telefoneInput.addEventListener("input", aplicarMascaraTelefone);

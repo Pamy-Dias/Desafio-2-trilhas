@@ -268,3 +268,14 @@ body {
         min-height: 42px;
     }
 }
+
+.mensagem-erro {
+  display: block;
+  color: #dc2626;
+  font-size: 0.785rem;
+  margin-top: 4px;
+}
+
+.input-erro {
+  border-color: #dc2626;
+}
